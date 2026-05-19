@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Naruto's Go To</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="header">
+
+<h1>🍥 Naruto's Go To</h1>
+
+<input
+type="text"
+class="search"
+placeholder="Search food...">
+
+</div>
+
+
+<div class="container">
+
+<div class="menu-panel">
+
+<h2>🍜 Menu</h2>
+
+<div class="food-container">
+
+
+<!-- RAMEN -->
+<div class="food-card">
+<img src="ramen.jpg">
+
+<div class="food-info">
+
+<h3>Ramen</h3>
+<div class="price">220 PHP</div>
+
+<div class="quantity">
+<button onclick="changeQty(this,-1)">-</button>
+<span>0</span>
+<button onclick="changeQty(this,1)">+</button>
+</div>
+
+<button
+class="order-btn"
+onclick="addOrder('Ramen',220,this)">
+Add To Order
+</button>
+
+</div>
+</div>
+
+
+<!-- SUSHI -->
+<div class="food-card">
+<img src="Sushi.jpg">
+
+<div class="food-info">
+
+<h3>Sushi</h3>
+
+<div class="price">180 PHP</div>
+
+<div class="quantity">
+<button onclick="changeQty(this,-1)">-</button>
+<span>0</span>
+<button onclick="changeQty(this,1)">+</button>
+</div>
+
+<button
+class="order-btn"
+onclick="addOrder('Sushi',180,this)">
+Add To Order
+</button>
+
+</div>
+</div>
+
+
+<!-- GYOZA -->
+<div class="food-card">
+
+<img src="gyoza.jpg">
+
+<div class="food-info">
+
+<h3>Gyoza</h3>
+
+<div class="price">110 PHP</div>
+
+<div class="quantity">
+<button onclick="changeQty(this,-1)">-</button>
+<span>0</span>
+<button onclick="changeQty(this,1)">+</button>
+</div>
+
+<button
+class="order-btn"
+onclick="addOrder('Gyoza',110,this)">
+Add To Order
+</button>
+
+</div>
+</div>
+
+
+<!-- TEMPURA -->
+<div class="food-card">
+
+<img src="tempura.jpg">
+
+<div class="food-info">
+
+<h3>Tempura</h3>
+
+<div class="price">150 PHP</div>
+
+<div class="quantity">
+<button onclick="changeQty(this,-1)">-</button>
+<span>0</span>
+<button onclick="changeQty(this,1)">+</button>
+</div>
+
+<button
+class="order-btn"
+onclick="addOrder('Tempura',150,this)">
+Add To Order
+</button>
+
+</div>
+</div>
+
+
+<!-- ONIGIRI -->
+<div class="food-card">
+
+<img src="onigiri.jpg">
+
+<div class="food-info">
+
+<h3>Onigiri</h3>
+
+<div class="price">65 PHP</div>
+
+<div class="quantity">
+<button onclick="changeQty(this,-1)">-</button>
+<span>0</span>
+<button onclick="changeQty(this,1)">+</button>
+</div>
+
+<button
+class="order-btn"
+onclick="addOrder('Onigiri',65,this)">
+Add To Order
+</button>
+
+</div>
+</div>
+
+
+<!-- KATSU -->
+<div class="food-card">
+
+<img src="katsu.jpg">
+
+<div class="food-info">
+
+<h3>Katsu Curry</h3>
+
+<div class="price">200 PHP</div>
+
+<div class="quantity">
+<button onclick="changeQty(this,-1)">-</button>
+<span>0</span>
+<button onclick="changeQty(this,1)">+</button>
+</div>
+
+<button
+class="order-btn"
+onclick="addOrder('Katsu Curry',200,this)">
+Add To Order
+</button>
+
+</div>
+</div>
+
+
+<!-- MOCHI -->
+<div class="food-card">
+
+<img src="mochi.jpg">
+
+<div class="food-info">
+
+<h3>Mochi</h3>
+
+<div class="price">85 PHP</div>
+
+<div class="quantity">
+<button onclick="changeQty(this,-1)">-</button>
+<span>0</span>
+<button onclick="changeQty(this,1)">+</button>
+</div>
+
+<button
+class="order-btn"
+onclick="addOrder('Mochi',85,this)">
+Add To Order
+</button>
+
+</div>
+</div>
+
+
+<!-- MATCHA -->
+<div class="food-card">
+
+<img src="matcha.jpg">
+
+<div class="food-info">
+
+<h3>Matcha Latte</h3>
+
+<div class="price">95 PHP</div>
+
+<div class="quantity">
+<button onclick="changeQty(this,-1)">-</button>
+<span>0</span>
+<button onclick="changeQty(this,1)">+</button>
+</div>
+
+<button
+class="order-btn"
+onclick="addOrder('Matcha Latte',95,this)">
+Add To Order
+</button>
+
+</div>
+</div>
+
+
+<!-- YAKISOBA -->
+<div class="food-card">
+
+<img src="yakisoba.jpg">
+
+<div class="food-info">
+
+<h3>Yakisoba</h3>
+
+<div class="price">140 PHP</div>
+
+<div class="quantity">
+<button onclick="changeQty(this,-1)">-</button>
+<span>0</span>
+<button onclick="changeQty(this,1)">+</button>
+</div>
+
+<button
+class="order-btn"
+onclick="addOrder('Yakisoba',140,this)">
+Add To Order
+</button>
+
+</div>
+</div>
+
+
+<!-- KARAAGE -->
+<div class="food-card">
+
+<img src="karaage.jpg">
+
+<div class="food-info">
+
+<h3>Karaage</h3>
+
+<div class="price">150 PHP</div>
+
+<div class="quantity">
+<button onclick="changeQty(this,-1)">-</button>
+<span>0</span>
+<button onclick="changeQty(this,1)">+</button>
+</div>
+
+<button
+class="order-btn"
+onclick="addOrder('Karaage',150,this)">
+Add To Order
+</button>
+
+</div>
+</div>
+
+</div>
+</div>
+
+
+
+<div class="order-panel">
+
+<h2>📋 CURRENT ORDER</h2>
+
+<div id="orders" class="order-list">
+
+<div class="empty">
+🍽️
+<p>No items yet</p>
+</div>
+
+</div>
+
+
+<div class="summary">
+
+<div class="line">
+<span>Subtotal</span>
+<span id="subtotal">₱0</span>
+</div>
+
+<div class="line">
+<span>VAT(12%)</span>
+<span id="vat">₱0</span>
+</div>
+
+<hr>
+
+<div class="line">
+
+<b>Total</b>
+
+<b id="total">
+₱0
+</b>
+
+</div>
+
+<div id="warningBox" class="warning"></div>
+
+</div>
+
+
+<input
+id="money"
+class="money"
+placeholder="Cash Tendered">
+
+
+<div class="quick-money">
+
+<button onclick="addMoney(50)">₱50</button>
+
+<button onclick="addMoney(100)">₱100</button>
+
+<button onclick="addMoney(500)">₱500</button>
+
+<button onclick="exactAmount()">Exact</button>
+
+<button onclick="clearMoney()">Clear</button>
+
+</div>
+
+
+<button
+class="pay"
+onclick="payNow()">
+
+Charge Order
+
+</button>
+
+</div>
+
+</div>
+
+
+
+<div
+id="receiptModal"
+class="receipt-modal">
+
+<div class="receipt-box">
+
+<div class="receipt-header">
+
+<h2>🍥 NARUTO'S GO TO</h2>
+
+<p>Hidden Leaf Village Favorites</p>
+
+<p id="receiptDate"></p>
+
+</div>
+
+
+<div class="receipt-content">
+
+<div id="receiptItems"></div>
+
+<hr>
+
+<div class="line">
+<span>Total</span>
+<span id="rTotal"></span>
+</div>
+
+<div class="line">
+<span>Cash</span>
+<span id="rCash"></span>
+</div>
+
+<div class="line">
+
+<span style="color:green">
+Change
+</span>
+
+<span
+id="rChange"
+style="color:green">
+</span>
+
+</div>
+
+</div>
+
+<button
+class="closeReceipt"
+onclick="closeReceipt()">
+
+✕ Close
+
+</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
